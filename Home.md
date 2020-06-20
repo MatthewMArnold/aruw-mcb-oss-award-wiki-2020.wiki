@@ -1,5 +1,0 @@
-- Software Tools
-    - [Debugging Safety Information](./Software-Tools/Debugging-Safety-Information.md)
-    - [Debugging With J-Link](./Software-Tools/Debugging-With-JLink.md)
-    - [Debugging With ST-Link](./Software-Tools/Debugging-With-STLink.md)
-    - [Git Tutorial](./Software-Tools/Git-Tutorial.md)
