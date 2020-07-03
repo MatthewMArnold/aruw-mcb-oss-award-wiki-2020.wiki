@@ -3,3 +3,4 @@
     - [Debugging With ST-Link](./Software-Tools/Debugging-With-STLink)
     - [Debugging With J-Link](./Software-Tools/Debugging-With-JLink)
     - [Git Tutorial](./Software-Tools/Git-Tutorial)
+    - [How to Chip Erase the MCB](./Software-Tools/How-to-Chip-Erase-the-MCB)
