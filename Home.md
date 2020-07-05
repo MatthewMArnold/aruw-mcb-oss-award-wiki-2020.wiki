@@ -1,3 +1,7 @@
+- Meeting Notes
+    - [7/4/2020](./Meeting-Notes/7.4.2020)
+- Software Profiling
+    - [Profiling Main](./Software-Profiling/Profiling-Main)
 - Software Tools
     - [Debugging Safety Information](./Software-Tools/Debugging-Safety-Information)
     - [Debugging With ST-Link](./Software-Tools/Debugging-With-STLink)
