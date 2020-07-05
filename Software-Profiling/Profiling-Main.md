@@ -11,17 +11,17 @@ Drivers::djiMotorTxHandler.processCanSendData();
 
 - Debug build
     - 309 microseconds to execute with no hardware connected.
-        - `getDrivers().mpu6500.read()`: 228 microseconds.
-        - `getDrivers().errorController.update()`: 10 microseconds.
-        - `getDrivers().commandScheduler.run()`: 62 microseconds (two `SystemErrors` are being added to the scheduler each iteration, which take a significant time).
-        - `getDrivers().djiMotorTxHandler.processCanSendData()`: 9 microseconds.
+        - `Drivers::mpu6500.read()`: 228 microseconds.
+        - `Drivers::errorController.update()`: 10 microseconds.
+        - `Drivers::commandScheduler.run()`: 62 microseconds (two `SystemErrors` are being added to the scheduler each iteration, which take a significant time).
+        - `Drivers::djiMotorTxHandler.processCanSendData()`: 9 microseconds.
 
 - Release build
     - 234 microseconds to execute with no hardware connected.
-        - `getDrivers().mpu6500.read()`: 178 microseconds.
-        - `getDrivers().errorController.update()`: 4 microseconds.
-        - `getDrivers().commandScheduler.run()`: 47 microseconds (two `SystemErrors` are being added to the scheduler each iteration, which take a significant time).
-        - `getDrivers().djiMotorTxHandler.processCanSendData()`: 5 microseconds.
+        - `Drivers::mpu6500.read()`: 178 microseconds.
+        - `Drivers::errorController.update()`: 4 microseconds.
+        - `Drivers::commandScheduler.run()`: 47 microseconds (two `SystemErrors` are being added to the scheduler each iteration, which take a significant time).
+        - `Drivers::djiMotorTxHandler.processCanSendData()`: 5 microseconds.
 
 ### IO update
 
