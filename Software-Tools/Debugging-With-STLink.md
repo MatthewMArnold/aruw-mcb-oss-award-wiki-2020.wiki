@@ -12,7 +12,7 @@ There are a couple of ways to debug on the MCB. This tutorial we will cover what
 
 ## Necessary software
 
-In addition to the general software requirements described [in the main repository](https://gitlab.com/aruw/code-2019-2020/mcb-2019-2020/-/blob/develop/README.md), it is important to have the ST-Link V2 driver. If you don't already have it, refer to the main repository for how to download it.
+In addition to the general software requirements described [in the main repository](https://gitlab.com/aruw/code-2019-2020/aruw-mcb/-/blob/develop/README.md), it is important to have the ST-Link V2 driver. If you don't already have it, refer to the main repository for how to download it.
 
 ## How to debug
 
@@ -100,9 +100,9 @@ Info : clock speed 2000 kHz
 Info : STLINK V2J33S7 (API v2) VID:PID 0483:3748
 Info : Target voltage: 3.233952
 Error: init mode failed (unable to connect to the target)
-mcb-2019-2020\mcb-2019-2020-project\modm/openocd.cfg:13: Error:
+aruw-mcb\aruw-mcb-project\modm/openocd.cfg:13: Error:
 in procedure 'modm_program'
-in procedure 'program' called at file "mcb-2019-2020\mcb-2019-2020-project\modm/openocd.cfg", line 13
+in procedure 'program' called at file "aruw-mcb\aruw-mcb-project\modm/openocd.cfg", line 13
 ** OpenOCD init failed **
 shutdown command invoked
 
@@ -134,9 +134,9 @@ Info : The selected transport took over low-level target control. The results mi
 modm_program
 Info : clock speed 2000 kHz
 Error: open failed: jtag_libusb_open() returned error -4
-C:\Users\Matthew\Documents\UW\ARUW\repos\aruw-edu\mcb-2019-2020\mcb-2019-2020-project\modm/openocd.cfg:13: Error:
+C:\Users\Matthew\Documents\UW\ARUW\repos\aruw-edu\aruw-mcb\aruw-mcb-project\modm/openocd.cfg:13: Error:
 in procedure 'modm_program'
-in procedure 'program' called at file "C:\Users\Matthew\Documents\UW\ARUW\repos\aruw-edu\mcb-2019-2020\mcb-2019-2020-project\modm/openocd.cfg", line 13
+in procedure 'program' called at file "C:\Users\Matthew\Documents\UW\ARUW\repos\aruw-edu\aruw-mcb\aruw-mcb-project\modm/openocd.cfg", line 13
 ** OpenOCD init failed **
 shutdown command invoked
 

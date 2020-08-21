@@ -30,7 +30,7 @@ The ST-Link is an effective tool for uploading code to an MCB and for step-throu
 
 ## Setup
 
-If you have not done so already, download and install the software. See the [main repo's readme](https://gitlab.com/aruw/code-2019-2020/mcb-2019-2020/-/blob/develop/README.md)
+If you have not done so already, download and install the software. See the [main repo's readme](https://gitlab.com/aruw/code-2019-2020/aruw-mcb/-/blob/develop/README.md)
 
 In the repository's [project folder](https://gitlab.com/aruw/code-2019-2020/aruw-edu/-/wikis/Definitions#vscode-project-folder) you are working in, build the debug version of the code. To do so, in VSCode, type  <kbd>ctrl</kbd> + <kbd>shift</kbd> + <kbd>p</kbd>, then select "Tasks: Run Task", then "Build - Debug".
 
@@ -58,7 +58,7 @@ The next page will prompt for connection settings. Select "SWD" for "Target Inte
     <img src="../uploads/ozone_new_project_settings.PNG" alt="Ozone new project settings">
     <br><br>
 
-Click next. The setup will now prompt you for ELF file. In the project file you are working in, find the `.elf` file associated with the build you just completed above. For aruw-edu, this file will be located in the folder `build/debug` and will be called `aruw-edu.elf`. For the repo "mcb-2019-2020" the file will be located in `mcb-2019-2020-project/build/hardware/debug` and will be called `mcb-2019-2020.elf`.
+Click next. The setup will now prompt you for ELF file. In the project file you are working in, find the `.elf` file associated with the build you just completed above. For aruw-edu, this file will be located in the folder `build/debug` and will be called `aruw-edu.elf`. For the repo "aruw-mcb" the file will be located in `aruw-mcb-project/build/hardware/debug` and will be called `aruw-mcb.elf`.
 
 Select "Finish" and then save the newly created project file (<kbd>ctrl</kbd>+<kbd>S</kbd>, then save this project anywhere you would like so you don't have to go through this setup any time you want to debug.
 
