@@ -1,3 +1,4 @@
+- [Style Guide](./C++-ARUW-Style-Guide)
 - Meeting Notes
     - [7/4/2020](./Meeting-Notes/7.4.2020)
 - Software Profiling
