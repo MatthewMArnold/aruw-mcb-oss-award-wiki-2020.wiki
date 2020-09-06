@@ -1,3 +1,9 @@
+- Full Setup Guides (DO NOT USE unless absolutely necessary, these are deprecated, if possible use
+  the setup guide on aruw-mcb's README, see
+  [here](https://gitlab.com/aruw/code-2019-2020/aruw-mcb-2019-2020/-/blob/develop/README.md#new-user-guide)).
+    - [Windows Setup](./Complete-Setup-Guides/Windows-Setup)
+    - [Debian Linux Setup](./Complete-Setup-Guides/Debian-Linux-Setup)
+    - [Windows WSL Setup](./Complete-Setup-Guides/Windows-WSL-Setup)
 - [Style Guide](./C++-ARUW-Style-Guide)
 - Meeting Notes
     - [7/4/2020](./Meeting-Notes/7.4.2020)
