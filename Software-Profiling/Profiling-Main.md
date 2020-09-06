@@ -1,3 +1,5 @@
+These tests were carried out using `robot=TARGET_SOLDIER`, on the new soldier with all motors connected, running default commands.
+
 ## Profiling vanilla develop per 7/5/2020
 
 ### Code run every two milliseconds
