@@ -7,6 +7,8 @@
 - [Style Guide](./C++-ARUW-Style-Guide)
 - [Soldier Hardware Block Diagram](./Soldier-Hardware-Block-Diagram)
 - [File Directory Structure](./File-Directory-Structure)
+- Solidified Architecture Design
+    - [Main Control Loop](./Solidified-Architecture-Design/Main-Control-Loop)
 - Meeting Notes
     - [7/4/2020](./Meeting-Notes/7.4.2020)
 - Software Profiling
