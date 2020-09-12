@@ -5,6 +5,7 @@
     - [Debian Linux Setup](./Complete-Setup-Guides/Debian-Linux-Setup)
     - [Windows WSL Setup](./Complete-Setup-Guides/Windows-WSL-Setup)
 - [Style Guide](./C++-ARUW-Style-Guide)
+- [Soldier-Hardware-Block-Diagram.md](./Soldier-Hardware-Block-Diagram)
 - Meeting Notes
     - [7/4/2020](./Meeting-Notes/7.4.2020)
 - Software Profiling
