@@ -1,0 +1,9 @@
+{
+    "[markdown]": {
+        "editor.wordWrap": "off",
+        "editor.quickSuggestions": false,
+        "editor.rulers": [
+            100
+        ]
+    },
+}
