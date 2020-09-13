@@ -26,32 +26,32 @@ The ST-Link is an effective tool for uploading code to an MCB and for step-throu
 
 ## Setup
 
-If you have not done so already, download and install the software. See the [main repo's readme](https://gitlab.com/aruw/controls/aruw-mcb/-/blob/develop/README.md)
+If you have not done so already, download and install the software. See the [main repo's readme](https://github.com/uw-advanced-robotics/aruw-mcb#new-user-guide)
 
-In the repository's [project folder](https://gitlab.com/aruw/code-2019-2020/aruw-edu/-/wikis/Definitions#vscode-project-folder) you are working in, build the debug version of the code. To do so, in VSCode, type  <kbd>ctrl</kbd> + <kbd>shift</kbd> + <kbd>p</kbd>, then select "Tasks: Run Task", then "Build - Debug".
+In the repository's project folder you are working in, build the debug version of the code. To do so, in VSCode, type  <kbd>ctrl</kbd> + <kbd>shift</kbd> + <kbd>p</kbd>, then select "Tasks: Run Task", then "Build - Debug".
 
 Open Ozone. This is a stand alone graphical debugger. It is a bit old and not as nice as VSCode, but it gets the job done.
 
 You should see a prompt like what is shown below. Select "Create new project".
     <br><br>
-    <img src="../uploads/ozone_new_project.PNG" alt="Ozone new project">
+    <img src="./uploads/ozone_new_project.PNG" alt="Ozone new project">
     <br><br>
 
 From here you will be prompted to select a device. Below "Device", click the "...".
     <br><br>
-    <img src="../uploads/ozone_new_project_device.PNG" alt="Ozone new project device">
+    <img src="./uploads/ozone_new_project_device.PNG" alt="Ozone new project device">
     <br><br>
 
 Into the search window that pops up, type in "STM32F427II" and double click on the result.
     <br><br>
-    <img src="../uploads/ozone_new_project_device_select.PNG" alt="Ozone new project device select">
+    <img src="./uploads/ozone_new_project_device_select.PNG" alt="Ozone new project device select">
     <br><br>
 
 Click next (no Peripherals are necessary).
 
 The next page will prompt for connection settings. Select "SWD" for "Target Interface" and "USB" for "Host Interface". For "Target Interface Speed", no particular speed is required, but 10 MHz is what I use. The final settings are below.
     <br><br>
-    <img src="../uploads/ozone_new_project_settings.PNG" alt="Ozone new project settings">
+    <img src="./uploads/ozone_new_project_settings.PNG" alt="Ozone new project settings">
     <br><br>
 
 Click next. The setup will now prompt you for ELF file. In the project file you are working in, find the `.elf` file associated with the build you just completed above. For aruw-edu, this file will be located in the folder `build/debug` and will be called `aruw-edu.elf`. For the repo "aruw-mcb" the file will be located in `aruw-mcb-project/build/hardware/debug` and will be called `aruw-mcb.elf`.
@@ -66,7 +66,7 @@ You can now start debugging in Ozone. First lets go through the basic procedure 
 2. In your Ozone project, click on the green power button in the top left of the screen. If the debugger asks about emulation settings, the J-Link is not connected properly.
 3. The green button should have now been replaced by a red power button. See the image below. To the right of the power button, you should see a play button, a reset button, a step over, step into, and step out of button. You will see that the green highlight indicates where in the program the debugger is paused. Currently, it is paused at the start of the `main()` function.
 <br><br>
-<img src="../uploads/ozone_upload_page.PNG" alt="Ozone upload page">
+<img src="./uploads/ozone_upload_page.PNG" alt="Ozone upload page">
 <br>
 
 4. If you want to set any breakpoints, do so now. To set a breakpoint, click on one of the grey circles to the next of your code. To start running the program click the run button next to the power button.
