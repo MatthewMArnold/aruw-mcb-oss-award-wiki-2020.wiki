@@ -61,12 +61,12 @@ This guide is designed for Ubuntu 18.04 and 20.04 LTS. With this setup, full uni
     ```
 17. If you have an ST-Link on hand (if you are in lab, ask someone to help find one), test if the installation worked correctly. See the end of the document mentioned in the previous step to insure the ST-Link driver is properly installed.
 18. Download and install [VSCode](https://code.visualstudio.com/download).
-19. Clone this repository: In a new terminal (Git Bash, anaconda, or cmd should work) type `git clone --recursive https://gitlab.com/aruw/code-2019-2020/mcb-2019-2020.git`.
-    - _If you forget the `--recursive`, run: `git submodule init .\mcb-2019-2020\modm\` and `git submodule update --recursive`._
+19. Clone this repository: In a new terminal (Git Bash, anaconda, or cmd should work) type `git clone --recursive https://gitlab.com/aruw/controls/aruw-mcb.git`.
+    - _If you forget the `--recursive`, run: `git submodule init .\aruw-mcb\modm\` and `git submodule update --recursive`._
 20. Restart your computer to insure all installs have been updated.
 
 ## VSCode setup guide
 
-1. Open the `mcb-2019-2020` folder in VSCode. The first time you try to open this folder, you can start VSCode, then in the "Welcome" page, under the "Start" menu, find "Open folder...". **Important: do NOT open the `aruw-mcb-project` folder.** If you do you will not be able to build code and VSCode intellisense will not work as expected.
+1. Open the `aruw-mcb` folder in VSCode. The first time you try to open this folder, you can start VSCode, then in the "Welcome" page, under the "Start" menu, find "Open folder...". **Important: do NOT open the `aruw-mcb-project` folder.** If you do you will not be able to build code and VSCode intellisense will not work as expected.
 2. When you open up the folder, VSCode should prompt you to install the recommended extensions. Click "install recommended extensions". You should now have the "C/C++", "Cortex-Debug", and "aruw robot chooser" extensions.
     - If you do not, in extensions: marketplace (to open, type <kbd>Ctrl</kbd>+<kbd>shift</kbd>+<kbd>X</kbd>), search "@recommended" and install all under "WORKSPACE RECOMMENDED".
