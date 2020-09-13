@@ -106,6 +106,7 @@ Refer to the following pages that include hardware and software system block dia
 flow diagrams.
 
 <!-- TODO add more stuff here -->
+- [Architecture Layout](Architecture-Layout)
 - [Soldier Hardware Block Diagram](Soldier-Hardware-Block-Diagram)
 - [Main Control Loop](Main-Control-Loop)
 

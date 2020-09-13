@@ -8,6 +8,7 @@
 
 **Block Diagrams**
 
+- [[Architecture Layout]]
 - [[Soldier Hardware Block Diagram]]
 - [[Main Control Loop]]
 <!-- add more block diagrams here -->
