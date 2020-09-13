@@ -13,6 +13,8 @@
 <!-- add more block diagrams here -->
 
 **Theoretical support analysis**
+
+- [[Command Subsystem Framework]]
 <!-- add stuff here -->
 
 **Embedded Debugging Tools**
@@ -25,6 +27,5 @@
 
 - [[File Directory Structure]]
 - [[C++ ARUW Style Guide]]
-- [[Road Map for Future Optimization]]
 - [[Git Tutorial]]
 - [API Documentation](https://aruw.gitlab.io/controls/aruw-mcb/)

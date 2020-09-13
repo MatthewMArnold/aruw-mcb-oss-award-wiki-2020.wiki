@@ -13,7 +13,6 @@
 - [Software architecture or hierarchy diagram](#Software-architecture-or-hierarchy-diagram)
 - [Future development](#Future-development)
 
-
 ## Software Function Introduction
 
 Welcome the the aruw-mcb wiki! This repository stores ARUW's "Main Control Board" (MCB) code for the
@@ -112,7 +111,10 @@ flow diagrams.
 
 ## Principle introduction and theoretical support analysis
 
-<!-- TODO -->
+See the following pages:
+
+- [Command subsystem framework](Command-Subsystem-Framework)
+<!-- TODO add more stuff here-->
 
 ## Software architecture or hierarchy diagram
 
