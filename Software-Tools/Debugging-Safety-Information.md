@@ -1,7 +1,3 @@
-Contents
-
-[[_TOC_]]
-
 ## Overview
 
 **When done improperly, debugging code that is not fully tested can be very dangerous.** The robots we work with are large, weighing thirty to seventy pounds and have moving parts that can seriously damage people if code is ran on a robot without proper safety procedures. Safe testing procedures are  described below.

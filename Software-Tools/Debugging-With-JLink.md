@@ -1,7 +1,3 @@
-## Contents
-
-[[_TOC_]] 
-
 ## Overview
 
 The J-Link offers a second way to debug the MCB. This tutorial will first cover why you would use a J-Link over an ST-Link, a setup guide, and debugging-related information.

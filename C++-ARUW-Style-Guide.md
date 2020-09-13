@@ -1,7 +1,3 @@
-## Contents
-
-[[_TOC_]]
-
 ## Overview
 
 We follow the [Google C++ style guide](https://google.github.io/styleguide/cppguide.html). Below lists some exceptions to the style guide as well as some rules that are in the Google style guide but that we have not followed previously.

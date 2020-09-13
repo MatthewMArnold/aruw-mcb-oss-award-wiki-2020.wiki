@@ -1,7 +1,3 @@
-## Contents
-
-[[_TOC_]]
-
 ## Overview
 
 There are a couple of ways to debug on the MCB. This tutorial we will cover what software is necessary for effectively for debugging and some important information you should know while debugging.

@@ -1,7 +1,3 @@
-## Contents
-
-[[_TOC_]]
-
 ## Overview
 
 The following will go over some simple git commands necessary for cloning a git repository, creating a new branch, adding and committing new changes to a branch, and pushing the branch to a remote. For this tutorial, I will use [Git Bash](https://git-scm.com/downloads) and some [VSCode](https://code.visualstudio.com/download). If you have done so already and want to use these tools, download and install both.
