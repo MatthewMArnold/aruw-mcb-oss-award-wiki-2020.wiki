@@ -30,7 +30,7 @@ The ST-Link is an effective tool for uploading code to an MCB and for step-throu
 
 ## Setup
 
-If you have not done so already, download and install the software. See the [main repo's readme](https://gitlab.com/aruw/code-2019-2020/aruw-mcb/-/blob/develop/README.md)
+If you have not done so already, download and install the software. See the [main repo's readme](https://gitlab.com/aruw/controls/aruw-mcb/-/blob/develop/README.md)
 
 In the repository's [project folder](https://gitlab.com/aruw/code-2019-2020/aruw-edu/-/wikis/Definitions#vscode-project-folder) you are working in, build the debug version of the code. To do so, in VSCode, type  <kbd>ctrl</kbd> + <kbd>shift</kbd> + <kbd>p</kbd>, then select "Tasks: Run Task", then "Build - Debug".
 

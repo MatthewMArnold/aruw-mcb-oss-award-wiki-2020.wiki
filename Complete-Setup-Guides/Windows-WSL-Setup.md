@@ -13,13 +13,13 @@ This guide for WSL works but has not been as rigorously tested as the Windows gu
     - Search for "Ubuntu 20.04" in the windows store search menu.
 3. Once the installation is complete, Search for "Ubuntu 20.04 LTS" and hit enter. The first time you open up the distribution, you will need to create a new user account and password for your Linux distribution. The terminal will prompt you set up an account. **Don't forget the password you entered, you will have to use it a lot.**
 4. See [here](https://docs.microsoft.com/en-us/windows/wsl/install-win10) if you are having issues installing WSL. Once WSL is set up, you should be able to open the "Ubuntu 20.04 LTS" terminal from the "Start" menu and see the below.<br>
-    <img src="https://gitlab.com/aruw/code-2019-2020/mcb-2019-2020/uploads/ad3b1391a2421ffca32344e175fd6e4e/Ubuntu_WSL_terminal.PNG" height=300px><br>
+    <img src="https://gitlab.com/aruw/controls/aruw-mcb/uploads/4a43e319a3d34e4d1d28c2c561e273dc/image.png" height=300px><br>
 5. In the Ubuntu terminal, type `sudo apt-get update && apt-get upgrade`.
 6. Download and Install [VSCode](https://code.visualstudio.com/download).
 7. Open a new VSCode window (Search for "VSCode" in the start menu), and in the resulting VSCode editor type <kbd>Ctrl</kbd>+<kbd>Shift</kbd>+<kbd>X</kbd>, which will open up an extension manager. In the "Search Extensions in Marketplace" search bar, type "Remote - WSL", click on the resulting extension, and click on the "Install" button.
 8. When the "Remote - WSL" extension is installed, in VSCode type <kbd>Ctrl</kbd>+<kbd>Shift</kbd>+<kbd>P</kbd> and type into the prompt that pops up "Remote Explorer: Focus on WSL Targets View" and hit enter.
 9. On the side panel that pops up, next to the "Ubuntu-20.04" WSL target, click on the folder (see image below).<br>
-    <img src="https://gitlab.com/aruw/code-2019-2020/mcb-2019-2020/uploads/3146eff6dccaec25fb46a2e2ee304a75/Remote_WSL_select_target.PNG" height=400px><br>
+    <img src="https://gitlab.com/aruw/controls/aruw-mcb/uploads/83a5b9ffdd6730426750d3b38d4d352d/image.png" height=400px><br>
 10. Another VSCode window will pop up indicating that you are being connected via WSL. Once the connection is complete, open up the VSCode terminal (this can be accomplished via <kbd>Ctrl</kbd>+<kbd>~</kbd>).
 11. With the Ubuntu 20.04 LTS WSL terminal open, type in the following commands:
     ```
@@ -52,9 +52,9 @@ This guide for WSL works but has not been as rigorously tested as the Windows gu
 15. Clone this repository:
     - **Important:** In the WSL terminal you have open, you should navigate away from `~/` (your WSL home directory, which you can't access via Windows) to a directory that you can access through your Windows system.
     - Your "c" drive can be found via `cd /mnt/c`. From there, you can navigate using `cd` to a directory where you would like the cloned repository to be stored.
-    - Once you have navigated to your desired directory, in the terminal type `git clone --recursive https://gitlab.com/aruw/code-2019-2020/mcb-2019-2020.git`.
-        - _If you forget the `--recursive`, run: `git submodule init .\mcb-2019-2020\modm\` and `git submodule update --recursive`._
-16. Open the `mcb-2019-2020` folder in your WSL version of VSCode. The first time you try to open this folder, you can start VSCode, then in the "Welcome" page, under the "Start" menu, find "Open folder...". **Important: do NOT open the `mcb-2019-2020-project` folder.** If you do you will not be able to build code and VSCode intellisense will not work as expected.
+    - Once you have navigated to your desired directory, in the terminal type `git clone --recursive https://gitlab.com/aruw/controls/aruw-mcb.git`.
+        - _If you forget the `--recursive`, run: `git submodule init .\aruw-mcb\modm\` and `git submodule update --recursive`._
+16. Open the `aruw-mcb` folder in your WSL version of VSCode. The first time you try to open this folder, you can start VSCode, then in the "Welcome" page, under the "Start" menu, find "Open folder...". **Important: do NOT open the `aruw-mcb-project` folder.** If you do you will not be able to build code and VSCode intellisense will not work as expected.
 17. When you open up the folder, VSCode should prompt you to install the recommended extensions. Click "install recommended extensions". You should now have the "C/C++", "Cortex-Debug", and "aruw robot chooser" extensions.
     - _**Note:** The Cortex-Debug extension must be installed on your Windows version of VSCode (its OK if it is default installed on your WSL version of VSCode). To do this, open up a new VSCode terminal, open up the extension marketplace <kbd>Ctrl</kbd>+<kbd>Shift</kbd>+<kbd>X</kbd>) and into the search menu type "Cortex-Debug". Install the extension that comes up._
 18. The next steps are not to be done through WSL (do not use the Ubuntu 18.04 LTS terminal you have open).
@@ -62,11 +62,11 @@ This guide for WSL works but has not been as rigorously tested as the Windows gu
 20. Add the path of the `/bin` directory of OpenOCD to your PATH environment variable.
     - In your Start menu, search for "environment" and select "Edit the system environment variables."
     - In the "User variables for _{your username here}_", where _{your username here}_ is a placeholder for your actual name. Double click on "Path."<br><br>
-    <img src="https://gitlab.com/aruw/code-2019-2020/mcb-2019-2020/uploads/49592ade19d3a60bb0377d1ae54fd3e6/EnvironmentVarsMain.jpg" height="500px"><br>
+    <img src="https://gitlab.com/aruw/controls/aruw-mcb/uploads/de0e4abb49593a7c8eec7bee2b84fcaa/image.jpg" height="500px"><br>
     - In "Edit environment variable," click "New."<br><br>
-    <img src="https://gitlab.com/aruw/code-2019-2020/mcb-2019-2020/uploads/8979edf979083ace722dba00883ad153/EnvironmentVarsPathVar.jpg" height="500px"><br>
+    <img src="https://gitlab.com/aruw/controls/aruw-mcb/uploads/999d7561f2b8b0726bcd36979b6ac04a/image.jpg" height="500px"><br>
     - Add the absolute path of the `/bin` directory of OpenOCD to the box that shows up after you click "New". <br><br>
-    <img src="https://gitlab.com/aruw/code-2019-2020/mcb-2019-2020/uploads/171f2c159ee4a765680aa7222627a7ec/EnvironmentVarsPathAddition.jpg" height="500px"><br>
+    <img src="https://gitlab.com/aruw/controls/aruw-mcb/uploads/2e5418bbe67e7646356890eba94276fc/image.jpg" height="500px"><br>
     - Select "OK."
 21. Download the ST-Link V-2 driver [here](https://drive.google.com/drive/u/1/folders/1Ndk8Q-uUtzo3sQtzOoguDAVBZSM3IKT1), unzip, and run the executable to install the driver.
 22. Download [ozone_jlink_jscope.zip](https://drive.google.com/drive/u/1/folders/1E9i1JBILotoFClKc6L3-m4OWuW0kiO5A) in our google drive. This contains installers for Ozone, the J-Link drivers, and J-Scope (all J-Link related software). Once downloaded and unzipped, run the three installers. 

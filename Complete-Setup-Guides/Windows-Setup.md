@@ -27,7 +27,7 @@ This setup is depreciated because our unit testing environment must run on a Lin
     pip install jinja2 scons future pyelftools lbuild
     ```
 9. Download and install [VSCode](https://code.visualstudio.com/download).
-10. Clone this repository: In a new terminal (Git Bash, anaconda, or cmd should work) type `git clone --recursive https://gitlab.com/aruw/code-2019-2020/aruw-mcb.git`.
+10. Clone this repository: In a new terminal (Git Bash, anaconda, or cmd should work) type `git clone --recursive https://gitlab.com/aruw/controls/aruw-mcb.git`.
     - _If you forget the `--recursive`, run: `git submodule init .\aruw-mcb\modm\` and `git submodule update --recursive`._
 3. Restart your computer to insure all installs have been updated.
 
