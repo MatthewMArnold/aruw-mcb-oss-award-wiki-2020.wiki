@@ -13,7 +13,7 @@ robot code without impacting other parts.
 
 A simple block diagram of a wrist mechanism's subsystem is illustrated below.
 
-<img src="../uploads/wrist_subsystem_command_block_diagram_1.jpg" width=500px>
+<img src="./uploads/wrist_subsystem_command_block_diagram_1.jpg" width=500px>
 
 The top section of the diagram illustrates what this subsystem encapsulates, whereas the bottom
 section illustrates the public API that a wrist subsystem may have for a command to interact with.
@@ -41,7 +41,7 @@ rotate the wrist into a grabbing position.
 
 A simple block diagram of a wrist mechanism's "extend wrist command" is illustrated below.
 
-<img src="../uploads/wrist_subsystem_command_block_diagram_2.jpg" width=500px>
+<img src="./uploads/wrist_subsystem_command_block_diagram_2.jpg" width=500px>
 
 ### API Details
 
@@ -79,13 +79,13 @@ commands it is comprised of._
 Below is a flow diagram of the command scheduler's `run` function. The scheduler is comprised of a
 map of subsystems to commands. 
 
-<img src="../uploads/command_scheduler_block_diagram.png" width=1000px>
+<img src="./uploads/command_scheduler_block_diagram.png" width=1000px>
 
 The other large portion of the command scheduler's job is deciding if a command scheduler can be
 added, outside of just adding default commands. Below is another flow diagram, this time of the
 command scheduler's `addCommand` function.
 
-<img src="../uploads/command_scheduler_add_command_block_diagram.png" width=1000px>
+<img src="./uploads/command_scheduler_add_command_block_diagram.png" width=1000px>
 
 The **command mapper** is used to schedule commands based on the state of the remote. A remote
 mapping and associated command can be added to the mapper. When the remote mapping is met, the
