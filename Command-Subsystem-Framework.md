@@ -13,7 +13,7 @@ robot code without impacting other parts.
 
 A simple block diagram of a wrist mechanism's subsystem is illustrated below.
 
-<img src="./uploads/wrist_subsystem_command_block_diagram_1.jpg" width=500px>
+<img src="./uploads/wrist_subsystem_command_block_diagram_1.png" width=500px>
 
 The top section of the diagram illustrates what this subsystem encapsulates, whereas the bottom
 section illustrates the public API that a wrist subsystem may have for a command to interact with.
@@ -41,7 +41,7 @@ rotate the wrist into a grabbing position.
 
 A simple block diagram of a wrist mechanism's "extend wrist command" is illustrated below.
 
-<img src="./uploads/wrist_subsystem_command_block_diagram_2.jpg" width=500px>
+<img src="./uploads/wrist_subsystem_command_block_diagram_2.png" width=500px>
 
 ### API Details
 
