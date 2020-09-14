@@ -87,9 +87,27 @@ command scheduler's `addCommand` function.
 
 <img src="./uploads/command_scheduler_add_command_block_diagram.png" width=1000px>
 
+## Command Mapper and Control Operator Interface
+
 The **command mapper** is used to schedule commands based on the state of the remote. A remote
 mapping and associated command can be added to the mapper. When the remote mapping is met, the
 command is scheduled.
+
+Currently the following types of remote maps are supported:
+
+- Press mappings:  The command associated with the mapping is added exactly once when the remote's
+  state matches the mapped state. 
+- Hold mappings: The command associated with the mapping is added once when the remote's state
+  matches the mapped state and removed when the state no longer matches.
+- Hold repeat mappings: The command associated with the mapping is added when the remote's state
+  matches the mapped state and is added again every time the command ends in its own. The command is
+  removed when the remote mapping no longer matches the mapping.
+- Toggle mappings: The command associated with the mapping is added when the state matches the
+  correct state and removed the next time you re-enter the state.
+
+The command mapper is designed such that when a command is mapped, instead of creating a new command
+and then deleting it when it is finished running, the same command is re-used when the remote
+mapping is met multiple times to avoid dynamic allocation.
 
 The **control operator interface** is an interface used to interpret remote stick and key values to
 be used by commands. This is useful for cases where it does not make sense for a command to be

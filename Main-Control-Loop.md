@@ -3,6 +3,7 @@ polling and as such does not provide interrupt callbacks. UART and CAN buffers a
 interrupt handlers by modm HALs and then polled by drivers in the main loop at a high frequency. A
 high level diagram is as follows:
 
-For more detailed control loops for individual subsystems, see [Controllers](TODO).
+For more detailed control loops for individual subsystems, see the "Theoretical Support Analysis"
+section.
 
 <img src="./uploads/main_loop_block_diagram.png" width=800px>

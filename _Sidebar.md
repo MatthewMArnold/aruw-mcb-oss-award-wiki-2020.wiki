@@ -16,6 +16,7 @@
 **Theoretical support analysis**
 
 - [[Command Subsystem Framework]]
+- [[Chassis Drive Controller]]
 <!-- add stuff here -->
 
 **Embedded Debugging Tools**

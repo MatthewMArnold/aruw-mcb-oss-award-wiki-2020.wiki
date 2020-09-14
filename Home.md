@@ -115,6 +115,7 @@ flow diagrams.
 See the following pages:
 
 - [Command subsystem framework](Command-Subsystem-Framework)
+- [Chassis Drive Controller](Chassis-Drive-Controller)
 <!-- TODO add more stuff here-->
 
 ## Software architecture or hierarchy diagram
