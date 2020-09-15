@@ -114,7 +114,8 @@ flow diagrams.
 
 See the following pages:
 
-- [Command subsystem framework](Command-Subsystem-Framework)
+- [Drivers Architecture](Drivers-Architecture)
+- [Command Subsystem Framework](Command-Subsystem-Framework)
 - [Chassis Drive Controller](Chassis-Drive-Controller)
 <!-- TODO add more stuff here-->
 
