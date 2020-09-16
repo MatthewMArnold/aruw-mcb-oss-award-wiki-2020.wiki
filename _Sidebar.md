@@ -8,9 +8,9 @@
 
 **Block Diagrams**
 
-- [[Architecture Layout]]
 - [[Soldier Hardware Block Diagram]]
 - [[Main Control Loop]]
+- [[Vision System Serial Protocol]]
 <!-- add more block diagrams here -->
 
 **Theoretical support analysis**
@@ -20,6 +20,11 @@
 - [[Chassis Drive Controller]]
 <!-- add stuff here -->
 
+**Software architecture or hierarchy diagram**
+
+- [[Software Architecture Layout]]
+- [[File Directory Structure]]
+
 **Embedded Debugging Tools**
 
 - [[Debugging Safety Information]]
@@ -28,7 +33,6 @@
 
 **Miscellaneous**
 
-- [[File Directory Structure]]
 - [[C++ ARUW Style Guide]]
 - [[Git Tutorial]]
 - [API Documentation](https://aruw.gitlab.io/controls/aruw-mcb/)

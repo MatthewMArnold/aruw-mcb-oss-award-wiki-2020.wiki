@@ -91,9 +91,9 @@ section for compilation instructions.
 The README's installation guide provides instructions on how to install our development Docker
 container. If you would like to avoid using Docker, refer to the following pages for complete but depreciated manual
 installation guides:
-- [Windows Setup](Windows-Setup)
-- [Windows WSL Setup](Windows-WSL-Setup)
-- [Debian Linux Setup](Debian-Linux-Setup)
+- [[Windows Setup]]
+- [[Windows WSL Setup-Setup]]
+- [[Debian Linux Setup-Setup]]
 
 ## File directory structure and usage
 
@@ -106,21 +106,27 @@ Refer to the following pages that include hardware and software system block dia
 flow diagrams.
 
 <!-- TODO add more stuff here -->
-- [Architecture Layout](Architecture-Layout)
-- [Soldier Hardware Block Diagram](Soldier-Hardware-Block-Diagram)
-- [Main Control Loop](Main-Control-Loop)
+- [[Software Architecture Layout]]
+- [[Soldier Hardware Block Diagram]]
+- [[Main Control Loop]]
+- [[Vision System Serial Protocol]]
 
 ## Principle introduction and theoretical support analysis
 
 See the following pages:
 
-- [Drivers Architecture](Drivers-Architecture)
-- [Command Subsystem Framework](Command-Subsystem-Framework)
-- [Chassis Drive Controller](Chassis-Drive-Controller)
+- [[Drivers Architecture]]
+- [[Command Subsystem Framework]]
+- [[Chassis Drive Controller]]
 <!-- TODO add more stuff here-->
 
 ## Software architecture or hierarchy diagram
 
+Refer to the following pages:
+
+- [[Software Architecture Layout]]
+- [[File Directory Structure]]
+- [[Vision System Serial Protocol]]
 <!-- TODO -->
 
 ## Future development
