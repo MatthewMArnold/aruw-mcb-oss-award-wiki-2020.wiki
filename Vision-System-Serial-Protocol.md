@@ -38,16 +38,17 @@ ___
 
 This message is sent from the Jetson to the MCB.
 
-| Idx | Attribute       | Value |
-| --- | --------------- | ----- |
-| 1   | Data Length [0] | 0x04  |
-| 2   | Data Length [1] | 0x00  |
-| 5   | Message type [0]| 0x01  |
-| 6   | Message type [1]| 0x00  |
+| Idx | Attribute       | Value                                |
+| --- | --------------- | -----                                |
+| 1   | Data Length [0] | 0x05                                 |
+| 2   | Data Length [1] | 0x00                                 |
+| 5   | Message type [0]| 0x01                                 |
+| 6   | Message type [1]| 0x00                                 |
 | 7   | **pitch[0]**    | MSB of pitch to 1 decimal place * 10 |
 | 8   | **pitch[1]**    | LSB of pitch to 1 decimal place * 10 |
-| 9   | **yaw[0]**      | MSB of yaw to 1 decimal place * 10 |
-| 10  | **yaw[0]**      | LSB of yaw to 1 decimal place * 10 |
+| 9   | **yaw[0]**      | MSB of yaw to 1 decimal place * 10   |
+| 10  | **yaw[0]**      | LSB of yaw to 1 decimal place * 10   |
+| 11  | **has_target**  | 1 if target acquired, 0 otherwise    |
 
 To send turret bearings to the MCB, take the targeted pitch and yaw angles (in degrees), multiply by
 10, then truncate to integers.
