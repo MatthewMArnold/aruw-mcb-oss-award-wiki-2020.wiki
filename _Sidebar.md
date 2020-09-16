@@ -1,12 +1,12 @@
 **[[Home]]**
 
-**Compilation and Installation**
+**Compilation and installation**
 
 - [[Debian Linux Setup]]
 - [[Windows Setup]]
 - [[Windows WSL Setup]]
 
-**Block Diagrams**
+**Block diagrams**
 
 - [[Soldier Hardware Block Diagram]]
 - [[Main Control Loop]]
@@ -25,7 +25,7 @@
 - [[Software Architecture Layout]]
 - [[File Directory Structure]]
 
-**Embedded Debugging Tools**
+**Embedded debugging tools**
 
 - [[Debugging Safety Information]]
 - [[Debugging with the JLink]]

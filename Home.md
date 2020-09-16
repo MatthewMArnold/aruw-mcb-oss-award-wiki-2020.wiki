@@ -42,11 +42,11 @@ of on-robot testing time the last year has been limited. These can be easily wri
 simulation framework has been set up such that all of our code can be compiled and ran on a Linux
 machine.
 
-## Capabilities and Results (Software effects display)
+## Capabilities and results (software effects display)
 
 <!-- TODO -->
 
-## Dependencies and Hardware/Software environment
+## Dependencies and hardware/software environment
 
 The following is the hardware and software we use on our production standard robot. Miscellaneous
 hardware for other robots is not listed, but includes linear distance sensors and IMUs.
@@ -81,7 +81,7 @@ hardware for other robots is not listed, but includes linear distance sensors an
 - Visual Studio Code
 - [`modm`](modm.io), a C++-native HAL generator
 
-## Installation and Compilation
+## Installation and compilation
 
 See the README's [new user guide](https://github.com/uw-advanced-robotics/aruw-mcb#new-user-guide)
 for installation instructions. Refer to the README's [building and running via the
