@@ -92,8 +92,8 @@ The README's installation guide provides instructions on how to install our deve
 container. If you would like to avoid using Docker, refer to the following pages for complete but depreciated manual
 installation guides:
 - [[Windows Setup]]
-- [[Windows WSL Setup-Setup]]
-- [[Debian Linux Setup-Setup]]
+- [[Windows WSL Setup]]
+- [[Debian Linux Setup]]
 
 ## File directory structure and usage
 
