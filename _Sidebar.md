@@ -35,4 +35,5 @@
 
 - [[C++ ARUW Style Guide]]
 - [[Git Tutorial]]
+- [[Control Flow Diagram Reference]]
 - [API Documentation](https://aruw.gitlab.io/controls/aruw-mcb/)
