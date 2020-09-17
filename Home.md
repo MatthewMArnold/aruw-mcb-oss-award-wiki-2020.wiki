@@ -105,6 +105,9 @@ directory structure.
 Refer to the following pages that include hardware and software system block diagrams and control
 flow diagrams.
 
+_**Note:** If the control flow diagrams are not clear, refer to the
+[[Control Flow Diagram Reference]]._
+
 <!-- TODO add more stuff here -->
 - [[Software Architecture Layout]]
 - [[Soldier Hardware Block Diagram]]
