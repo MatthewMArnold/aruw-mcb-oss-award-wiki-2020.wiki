@@ -116,11 +116,15 @@ _**Note:** If the control flow diagrams are not clear, refer to the
 
 ## Principle introduction and theoretical support analysis
 
+The main concepts on display in the following sections are the power and configurability of the
+developed framework.
+
 See the following pages:
 
 - [[Drivers Architecture]]
 - [[Command Subsystem Framework]]
 - [[Chassis Drive Controller]]
+- [[Agitator Controller]]
 <!-- TODO add more stuff here-->
 
 ## Software architecture or hierarchy diagram

@@ -5,8 +5,7 @@ command](https://github.com/uw-advanced-robotics/aruw-mcb/blob/develop/aruw-mcb-
 command](https://github.com/uw-advanced-robotics/aruw-mcb/blob/develop/aruw-mcb-project/src/aruwsrc/control/chassis/wiggle_drive_command.cpp),
 and [chassis
 subsystem](https://github.com/uw-advanced-robotics/aruw-mcb/blob/develop/aruw-mcb-project/src/aruwsrc/control/chassis/chassis_subsystem.cpp).
-This page assumes you have read the page on the [[command Subsystem Framework]] before looking at
-this page.
+This page assumes you have previously read [[Command Subsystem Framework]].
 
 ## Initial I/O interaction, filtering user desired RPM
 

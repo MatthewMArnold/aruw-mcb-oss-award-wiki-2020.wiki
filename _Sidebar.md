@@ -18,6 +18,7 @@
 - [[Drivers Architecture]]
 - [[Command Subsystem Framework]]
 - [[Chassis Drive Controller]]
+- [[Agitator Controller]]
 <!-- add stuff here -->
 
 **Software architecture or hierarchy diagram**
