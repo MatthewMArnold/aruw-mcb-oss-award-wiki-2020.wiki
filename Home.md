@@ -75,7 +75,7 @@ hardware for other robots is not listed, but includes linear distance sensors an
     - [scons](https://scons.org/), a build tool
     - python 3
     - lbuild, a generation tool
-    - (arm-none-eabi-gcc/g++)[https://developer.arm.com/tools-and-software/open-source-software/developer-tools/gnu-toolchain/gnu-rm/downloads]
+    - [arm-none-eabi-gcc/g++](https://developer.arm.com/tools-and-software/open-source-software/developer-tools/gnu-toolchain/gnu-rm/downloads)
     - GNU/Linux gcc/g++
 - [Openocd](http://openocd.org/), an on-chip debugger
 - Visual Studio Code
