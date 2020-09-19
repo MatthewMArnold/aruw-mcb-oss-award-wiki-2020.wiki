@@ -1,32 +1,30 @@
 **[[Home]]**
 
-**Compilation and installation**
+**Compilation and Installation**
 
 - [[Debian Linux Setup]]
 - [[Windows Setup]]
 - [[Windows WSL Setup]]
 
-**Block diagrams**
+**Block Diagrams**
 
 - [[Soldier Hardware Block Diagram]]
 - [[Main Control Loop]]
 - [[Vision System Serial Protocol]]
-<!-- add more block diagrams here -->
 
-**Theoretical support analysis**
+**Theoretical Support Analysis**
 
 - [[Drivers Architecture]]
 - [[Command Subsystem Framework]]
 - [[Chassis Drive Controller]]
 - [[Agitator Controller]]
-<!-- add stuff here -->
 
-**Software architecture or hierarchy diagram**
+**Software Architecture or Hierarchy Diagram**
 
 - [[Software Architecture Layout]]
 - [[File Directory Structure]]
 
-**Embedded debugging tools**
+**Embedded Debugging Tools**
 
 - [[Debugging Safety Information]]
 - [[Debugging with the JLink]]

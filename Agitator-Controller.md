@@ -1,6 +1,6 @@
 This page is dedicated to a description of the agitator controller and how it has been integrated into
 the command/subsystem framework. The agitator subsystem subsystem and its associated commands
-are designed to be highly configurable and are used for standard robot agitator control. The
+are designed to be highly configurable and are used for soldier robot agitator control. The
 configurability of the agitator subsystem allowed its commands to be also used for engineer
 mechanism control as well as feeder control on both the hero and the sentinel. See the source code
 [here](https://github.com/uw-advanced-robotics/aruw-mcb/tree/develop/aruw-mcb-project/src/aruwsrc/control/agitator).

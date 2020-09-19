@@ -22,34 +22,55 @@ The MCB is a [RoboMaster Development Board Type
 A](https://store.dji.com/product/rm-development-board-type-a) which directly operates all major
 systems on our robots. Among these are drive, turret, launcher wheels, and human input.
 
-This repository includes all MCB code, including generated HALs, periphery scripts, build and deploy
-tools, test code, and source code developed for the 2020 RoboMaster robotics competition and as of
-recently in anticipation for the 2021 RoboMaster robotics competition. This system is responsible
-for robot control for all robot types; however, due to the pandemic, it was decided that we only
-focus control code for the soldier robot. Much of the controls infrastructure written for the
-soldier will be modified and expanded in the upcoming season to provide robot code that fully
-supports an array of robots.
+This repository includes all MCB code, including generated Hardware Abstraction Layers (HALs),
+periphery scripts, build and deploy tools, test code, and source code developed for the 2020
+RoboMaster robotics competition and as of recently in anticipation for the 2021 RoboMaster robotics
+competition. This system is responsible for robot control for all robot types; however, due to the
+pandemic, it was decided that we only focus control code for the soldier robot. Much of the controls
+infrastructure written for the soldier will be modified and expanded in the upcoming season to
+provide robot code that fully supports an array of robots.
 
 This repository replaces Keil MDK and CubeMX, which our team has used previously, with a custom
 VSCode setup and a bare bones open source C++ embedded HAL generator called `modm`. As a result, all
-of our code has been designed from the ground up in C++ since the end of last season. This codebase
-also is designed for longevity and testability in mind. Architecture has been designed such that
-control systems engineers are able to work with high level APIs, allowing more focus to be spent on
-improving control system code as opposed to working with low level HALs. Additionally, the
-architecture has been designed with unit tests in mind. Support for running unit tests in 'googletest'
-and 'googlemock' has been integrated into the repository. This is especially important as the amount
-of on-robot testing time the last year has been limited. These can be easily written, and a
-simulation framework has been set up such that all of our code can be compiled and ran on a Linux
-machine.
+of our code has been designed from the ground up in C++ since the end of last season. 
 
-## Capabilities and results (software effects display)
+## Capabilities and Results (Software Effects Display)
 
-<!-- TODO -->
+Our embedded framework is set up with the following core design principles in mind:
 
-## Dependencies and hardware/software environment
+This codebase has been set up with continuous integration (CI) and longevity in mind. We follow
+strict practices to ensure code is easy to read, modify, and interact with the codebase. While
+embedded code quality is not particularly interesting to display, a lot of time is spent adding or
+updating scripts used in our CI checks on GitLab. Below you can see what the output of a typical CI
+script that we use for automated verification when merging code into develop or master. As can be
+seen in the image, initial verification and an initial robot build is done in the first stage of 
+the pipeline, and in the second, all other robot types are built. The first stage also checks
+to ensure that it matches the expected auto-formatting rules (enforced by clang-format).
 
-The following is the hardware and software we use on our production standard robot. Miscellaneous
-hardware for other robots is not listed, but includes linear distance sensors and IMUs.
+<img src="uploads/ci_check.PNG" width=500px>
+
+Additionally, the architecture has been designed with unit tests in mind. A key feature that makes
+this possible is the same code that is run on the embedded system can run in an Ubuntu Linux
+environment. This is especially important as the amount of on-robot testing time the last year has
+been limited. Now that this framework is in place, we can easily unit test a piece of software
+off-robot. This will lead to more robust robot code and will allow us to be more efficient when we
+are testing on the robot.
+
+The low level architecture has also been designed such that control systems engineers may work with
+high level APIs, allowing more focus to be spent on improving control system code as opposed to
+working with low level HALs. Below you can see some of the controls code developed in this
+repository including integration with the vision system, agitator control with jam detection, and
+chassis "wiggle" drive.
+
+<img src="uploads/cv_tracking_plates.gif" height=300px>
+<img src="uploads/agitator_rotating.gif" height=300px>
+<img src="uploads/wiggle.gif" height=300px>
+
+## Dependencies and Hardware/Software Environment
+
+The following is a list of the hardware and software we use on our production standard (referred to
+as the "soldier" robot in this wiki and in the repository) robot. Miscellaneous hardware for other
+robots is not listed, but includes linear distance sensors and IMUs.
 
 ### Hardware
 
@@ -61,6 +82,9 @@ hardware for other robots is not listed, but includes linear distance sensors an
     - M3508 P19 brushless motors
     - M3510 gear motors
     - M2006 P36 brushless motors
+    - C620 motor controllers
+    - C610 motor controllers
+    - 820R motor controllers
     - Referee system (currently interfaces with 2019 version)
 - Jetson Xavier and periphery vision tools
 
@@ -69,7 +93,7 @@ hardware for other robots is not listed, but includes linear distance sensors an
 - Ubuntu 20.04 LTS docker container (see
   [aruw-mcb-dev-container](https://gitlab.com/aruw/controls/aruw-mcb-dev-container)), which includes
   the following:
-    - [googletest/googlemock](https://github.com/google/googletest)
+    - [`googletest`/`googlemock`](https://github.com/google/googletest)
     - [clang-format-10](https://releases.llvm.org/10.0.0/tools/clang/docs/ClangFormat.html), an
       auto-formatter
     - [scons](https://scons.org/), a build tool
@@ -81,7 +105,7 @@ hardware for other robots is not listed, but includes linear distance sensors an
 - Visual Studio Code
 - [`modm`](modm.io), a C++-native HAL generator
 
-## Installation and compilation
+## Installation and Compilation
 
 See the README's [new user guide](https://github.com/uw-advanced-robotics/aruw-mcb#new-user-guide)
 for installation instructions. Refer to the README's [building and running via the
@@ -89,32 +113,31 @@ terminal](https://github.com/uw-advanced-robotics/aruw-mcb#building-and-running-
 section for compilation instructions.
 
 The README's installation guide provides instructions on how to install our development Docker
-container. If you would like to avoid using Docker, refer to the following pages for complete but depreciated manual
-installation guides:
+container. If you would like to avoid using Docker, refer to the following pages for complete but
+depreciated manual installation guides:
 - [[Windows Setup]]
 - [[Windows WSL Setup]]
 - [[Debian Linux Setup]]
 
-## File directory structure and usage
+## File Directory Structure and Usage
 
 Refer to the page named [File Directory Structure](File-Directory-Structure) for information on the
 directory structure.
 
-## Software and hardware system block diagram, data flow diagram
+## Software and Hardware System Block Diagrams, Data Flow Diagrams
 
 Refer to the following pages that include hardware and software system block diagrams and control
 flow diagrams.
 
-_**Note:** If the control flow diagrams are not clear, refer to the
-[[Control Flow Diagram Reference]]._
+_**Note:** If the control flow diagrams are not clear, refer to the [[Control Flow Diagram
+Reference]]._
 
-<!-- TODO add more stuff here -->
 - [[Software Architecture Layout]]
 - [[Soldier Hardware Block Diagram]]
 - [[Main Control Loop]]
 - [[Vision System Serial Protocol]]
 
-## Principle introduction and theoretical support analysis
+## Principle Introduction and Theoretical Support Analysis
 
 The main concepts on display in the following sections are the power and configurability of the
 developed framework.
@@ -125,18 +148,16 @@ See the following pages:
 - [[Command Subsystem Framework]]
 - [[Chassis Drive Controller]]
 - [[Agitator Controller]]
-<!-- TODO add more stuff here-->
 
-## Software architecture or hierarchy diagram
+## Software Architecture or Hierarchy Diagram
 
 Refer to the following pages:
 
 - [[Software Architecture Layout]]
 - [[File Directory Structure]]
 - [[Vision System Serial Protocol]]
-<!-- TODO -->
 
-## Future development
+## Future Development
 
 For up-and-coming software development projects on each of our robots see our GitLab [milestones
 page](https://gitlab.com/aruw/controls/aruw-mcb/-/milestones). Here you will find defined goals for
@@ -144,19 +165,22 @@ upcoming quarters.
 
 Our general goals are as follows:
 
-- With a base architecture in place, we are ready to expand our unit test suite and
-  integrate our code with a full simulator that is currently being developed. Due to the impact of the coronavirus outbreak, it is still unlikely that we
-  will be able to resume fully in-person with the robots until 2021, so unit tests and simulation will have to be our main method of validation that we
+- With a base architecture in place, we are ready to expand our unit test suite and integrate our
+  code with a full simulator that is currently being developed. Due to the impact of the coronavirus
+  outbreak, it is still unlikely that we will be able to resume fully in-person with the robots
+  until 2021, so unit tests and simulation will have to be our main method of validation that we
   will use while developing new systems.
-- Improving integration with computer vision algorithms. This includes testing and
-  integration of a more complex turret gimbal controller that utilizes path planning.
-- Integrating a capacitor bank design into our soldier and optimizing chassis power
-  consumption. Since the 2018/2019 season, a lot of development has already gone into reworking how we handled chassis power
-  optimization, and we plan on improving our chassis power limiting algorithm and
+- Improving integration with computer vision algorithms. This includes testing and integration of a
+  more complex turret gimbal controller that utilizes path planning.
+- Integrating a capacitor bank design into our soldier and optimizing chassis power consumption.
+  Since the 2018/2019 season, a lot of development has already gone into reworking how we handled
+  chassis power optimization, and we plan on improving our chassis power limiting algorithm and
   replacing our simple speed controller with a state space controller that optimizes current draw.
-- Using the command/subsystem framework to build up a suite of subsystems, commands, and
-  comprised commands to be used by the engineer robot. The command/subsystem framework will allow us
-  to modularize and then heavily optimize automated collection.
-- Expanding the in-progress error logging and debugging work. This
-  utilizes the RoboMaster OLED board and serial debugging interface to provide members with a more
-  efficient method of tracking down hardware faults during the competition. See [this wiki page](https://gitlab.com/aruw/controls/aruw-mcb/-/wikis/Architecture-Design-Brainstorming/OLED-Serial-Architecture) for design brainstorming.
+- Using the command/subsystem framework to build up a suite of subsystems, commands, and comprised
+  commands to be used by the engineer robot. The command/subsystem framework will allow us to
+  modularize and then heavily optimize automated collection.
+- Expanding the in-progress error logging and debugging work. This utilizes the RoboMaster OLED
+  board and serial debugging interface to provide members with a more efficient method of tracking
+  down hardware faults during the competition. See [this wiki
+  page](https://gitlab.com/aruw/controls/aruw-mcb/-/wikis/Architecture-Design-Brainstorming/OLED-Serial-Architecture)
+  for design brainstorming.
